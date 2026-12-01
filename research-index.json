@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/robot-rsi-research",
   "primary_language": "zh-CN",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-12-01",
   "reference_format": "https://github.com/ReadbytheBeach/thousand-brains",
   "categories": [
     {
@@ -116,6 +116,7 @@
         "RSI-013",
         "RSI-005",
         "RSI-016",
+        "RSI-023",
         "RSI-021"
       ]
     },
@@ -1146,6 +1147,53 @@
         "RSI-012",
         "RSI-018",
         "RSI-020"
+      ]
+    },
+    {
+      "document_id": "RSI-023",
+      "path": "ndm-gym-research/ndm-gym-research.zh-CN.md",
+      "title_zh": "NDM Gym 与 MicroDuck RSI 中文技术调研",
+      "title_en": "NDM Gym for MicroDuck RSI: MuJoCo Warp, Training Compute, and VelStand Evaluation",
+      "language": "zh-CN",
+      "kind": "research_report",
+      "category": "motion",
+      "evidence_as_of": "2026-12-01",
+      "indexed_on": "2026-12-01",
+      "topics_zh": [
+        "MuJoCo Warp",
+        "可微世界模型",
+        "策略训练算力",
+        "MicroDuck VelStand",
+        "留出评估"
+      ],
+      "topics_en": [
+        "MuJoCo Warp",
+        "Differentiable world models",
+        "Policy training compute",
+        "MicroDuck VelStand",
+        "Held-out evaluation"
+      ],
+      "question_zh": "NDM Gym 怎样用 MuJoCo Warp 的数据训练控制策略，对现有 MicroDuck RSI 训练能节省多少时间，又该怎样验证？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "MuJoCo Warp 并行计算物理状态转移；NDM Gym 用这些数据拟合可微世界模型，并在短时预测中更新策略。MicroDuck 现有基线为 mjlab／MuJoCo Warp 与 PPO。"
+        },
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "G1 的 40.2–42.4 倍来自单 A100、4,096 个并行环境的控制步吞吐量。MicroDuck VelStand v8 的仿真起身指标改善后，真机表现退步并回滚。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "从同一个 VelStand 检查点比较 PPO 微调与 NDM 辅助微调，衡量达到相同低速转向与回归指标的 GPU 小时、整轮时间和真机试验次数。"
+        }
+      ],
+      "scope_zh": "整理公开项目资料和上游报告。MicroDuck 接入与训练对照均为待验证方案，G1 的吞吐量和显存条件仅适用于对应基准。",
+      "related_ids": [
+        "RSI-016",
+        "RSI-018",
+        "RSI-020",
+        "RSI-021"
       ]
     }
   ]
