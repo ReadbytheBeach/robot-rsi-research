@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/robot-rsi-research",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "reference_format": "https://github.com/ReadbytheBeach/thousand-brains",
   "categories": [
     {
@@ -115,6 +115,7 @@
       "document_ids": [
         "RSI-013",
         "RSI-005",
+        "RSI-024",
         "RSI-016",
         "RSI-023",
         "RSI-021"
@@ -1194,6 +1195,55 @@
         "RSI-018",
         "RSI-020",
         "RSI-021"
+      ]
+    },
+    {
+      "document_id": "RSI-024",
+      "path": "holosoma-tracker-research/holosoma-tracker-research.zh-CN.md",
+      "title_zh": "Holosoma-Tracker 与 Robot RSI 中文技术调研",
+      "title_en": "Holosoma-Tracker for Robot RSI: Whole-Body Tracking, Teleoperation, and World-Frame Feedback",
+      "language": "zh-CN",
+      "kind": "research_report",
+      "category": "motion",
+      "evidence_as_of": "2026-12-02",
+      "indexed_on": "2026-12-02",
+      "topics_zh": [
+        "全身动作跟踪",
+        "Unitree G1",
+        "遥操作",
+        "世界位姿",
+        "MicroDuck 失败复测"
+      ],
+      "topics_en": [
+        "Whole-body motion tracking",
+        "Unitree G1",
+        "Teleoperation",
+        "World-frame pose",
+        "MicroDuck failure replay"
+      ],
+      "question_zh": "Holosoma-Local 和 Holosoma-Global 如何控制 G1，真机结果能为 MicroDuck 的失败诊断与递归改进提供什么？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "Holosoma 为 29 自由度 G1 以 50 Hz 输出关节目标。Local 跟踪机身坐标中的参考，Global 加入动捕或激光惯性里程计提供的世界位姿。"
+        },
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "四段真机动作的骨盆平均位置误差为 Local 59 cm、Global 动捕 6 cm、Global 里程计 13 cm。腕部朝向、腕部位置和任务成功率各有独立口径。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "在 MicroDuck 双螺帽归拢任务记录参考、实际路径和物体位移，用同起点试验比较世界位姿反馈与现有近站控制，再验证失败采样能否帮助下一项技能。"
+        }
+      ],
+      "scope_zh": "核查技术报告 v1、演示及固定版本发布资料。G1 数字为作者报告，MicroDuck 适配、世界位姿反馈和 RSI 对照仍待实测。",
+      "related_ids": [
+        "RSI-005",
+        "RSI-013",
+        "RSI-016",
+        "RSI-018",
+        "RSI-020",
+        "RSI-023"
       ]
     }
   ]
