@@ -24,6 +24,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 5. [RSI-006 HG-DAgger 中文调研与人工接管证据链方案](hg-dagger-research/hg-dagger-research.zh-CN.md)
 6. [RSI-017 TAMPAgent 中文调研与机器人 RSI 研究方案](tampagent-research/tampagent-research.zh-CN.md)
 7. [RSI-003 ATLAS 与 SOMA 对 Robot RSI 的价值：中文技术调研](atlas-research/atlas-research.zh-CN.md)
+8. [RSI-025 RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究](rise-research/rise-research.zh-CN.md)
 
 ### 构建 MicroDuck 场景与嘴部操作实验 · Build MicroDuck scene and mouth-manipulation experiments
 
@@ -42,6 +43,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 4. [RSI-016 SuperMimic 中文调研](supermimic-research/supermimic-research.zh-CN.md)
 5. [RSI-023 NDM Gym 与 MicroDuck RSI 中文技术调研](ndm-gym-research/ndm-gym-research.zh-CN.md)
 6. [RSI-021 SuperGPC 与 Robot RSI：CoLA、SuperMimic 和 Antigravity 中文调研](supergpc-research/supergpc-research.zh-CN.md)
+7. [RSI-025 RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究](rise-research/rise-research.zh-CN.md)
 
 ### 连接示范数据与口头纠正 · Connect demonstration data and verbal corrections
 
@@ -90,6 +92,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 | RSI-021 | [SuperGPC 与 Robot RSI：CoLA、SuperMimic 和 Antigravity 中文调研](supergpc-research/supergpc-research.zh-CN.md) | SuperGPC for Robot RSI: CoLA and Comparisons with SuperMimic and Antigravity | 技术调研 · Research review | 2026-11-26 |
 | RSI-023 | [NDM Gym 与 MicroDuck RSI 中文技术调研](ndm-gym-research/ndm-gym-research.zh-CN.md) | NDM Gym for MicroDuck RSI: MuJoCo Warp, Training Compute, and VelStand Evaluation | 技术调研 · Research review | 2026-12-01 |
 | RSI-024 | [Holosoma-Tracker 与 Robot RSI 中文技术调研](holosoma-tracker-research/holosoma-tracker-research.zh-CN.md) | Holosoma-Tracker for Robot RSI: Whole-Body Tracking, Teleoperation, and World-Frame Feedback | 技术调研 · Research review | 2026-12-02 |
+| RSI-025 | [RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究](rise-research/rise-research.zh-CN.md) | RISE for MicroDuck: Perceptive Fall Recovery, Autonomous Experimentation and Robot Recursive Self-Improvement | 技术调研 · Research review | 2026-12-15 |
 
 ### 示范数据与语言交互 · Demonstration Data and Language Interaction
 

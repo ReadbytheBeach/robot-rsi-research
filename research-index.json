@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/robot-rsi-research",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-15",
   "reference_format": "https://github.com/ReadbytheBeach/thousand-brains",
   "categories": [
     {
@@ -94,7 +94,8 @@
         "RSI-004",
         "RSI-006",
         "RSI-017",
-        "RSI-003"
+        "RSI-003",
+        "RSI-025"
       ]
     },
     {
@@ -118,7 +119,8 @@
         "RSI-024",
         "RSI-016",
         "RSI-023",
-        "RSI-021"
+        "RSI-021",
+        "RSI-025"
       ]
     },
     {
@@ -1244,6 +1246,59 @@
         "RSI-018",
         "RSI-020",
         "RSI-023"
+      ]
+    },
+    {
+      "document_id": "RSI-025",
+      "path": "rise-research/rise-research.zh-CN.md",
+      "title_zh": "RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究",
+      "title_en": "RISE for MicroDuck: Perceptive Fall Recovery, Autonomous Experimentation and Robot Recursive Self-Improvement",
+      "language": "zh-CN",
+      "kind": "research_report",
+      "category": "motion",
+      "evidence_as_of": "2026-12-15",
+      "indexed_on": "2026-12-15",
+      "topics_zh": [
+        "感知式跌倒恢复",
+        "推理时运动引导",
+        "MicroDuck VelStand",
+        "近距离测距",
+        "自主实验",
+        "机器人递归自我改进"
+      ],
+      "topics_en": [
+        "Perceptive fall recovery",
+        "Test-time motion steering",
+        "MicroDuck VelStand",
+        "Short-range depth sensing",
+        "Autonomous experimentation",
+        "Robot recursive self-improvement"
+      ],
+      "question_zh": "MicroDuck 靠墙跌倒后，怎样选择起身方向并继续任务？如何验证恢复经验能否降低下一轮学习的成本？",
+      "reading_summary": [
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "RISE 作者在无引导仿真中报告 93.0% 的恢复成功率和 1.4 kN 的峰值接触力。G1 真机演示另行展示了靠墙恢复与方向引导。"
+        },
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "在理想平板算例中，正前方 8 cm 的 64 条测距中心射线均因过近被过滤，正侧方 15 cm 的 64 条射线均未碰到板。两种情况都不能据此判断空间可通行。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "以 VelStand 完整恢复流程为基线，比较动作选择、环境真值与可部署感知对安全起身和续行的影响，再用等预算试验检验失败采样对后续技能的价值。"
+        }
+      ],
+      "scope_zh": "核对作者项目页、视频、摘要转载和 MicroDuck 源码。未核读论文全文。本地只复算了射线几何，未实施 MicroDuck 恢复训练、动力学仿真对照或真机部署。",
+      "related_ids": [
+        "RSI-006",
+        "RSI-010",
+        "RSI-018",
+        "RSI-019",
+        "RSI-020",
+        "RSI-022",
+        "RSI-023",
+        "RSI-024"
       ]
     }
   ]
