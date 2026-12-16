@@ -25,6 +25,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 6. [RSI-017 TAMPAgent 中文调研与机器人 RSI 研究方案](tampagent-research/tampagent-research.zh-CN.md)
 7. [RSI-003 ATLAS 与 SOMA 对 Robot RSI 的价值：中文技术调研](atlas-research/atlas-research.zh-CN.md)
 8. [RSI-025 RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究](rise-research/rise-research.zh-CN.md)
+9. [RSI-026 持续自我建模、快速运动适应与 MicroDuck 机器人递归自我改进研究](self-modeling-rma-research/self-modeling-rma-research.zh-CN.md)
 
 ### 构建 MicroDuck 场景与嘴部操作实验 · Build MicroDuck scene and mouth-manipulation experiments
 
@@ -44,6 +45,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 5. [RSI-023 NDM Gym 与 MicroDuck RSI 中文技术调研](ndm-gym-research/ndm-gym-research.zh-CN.md)
 6. [RSI-021 SuperGPC 与 Robot RSI：CoLA、SuperMimic 和 Antigravity 中文调研](supergpc-research/supergpc-research.zh-CN.md)
 7. [RSI-025 RISE 与 MicroDuck 自主跌倒恢复及机器人递归自我改进研究](rise-research/rise-research.zh-CN.md)
+8. [RSI-026 持续自我建模、快速运动适应与 MicroDuck 机器人递归自我改进研究](self-modeling-rma-research/self-modeling-rma-research.zh-CN.md)
 
 ### 连接示范数据与口头纠正 · Connect demonstration data and verbal corrections
 
@@ -70,6 +72,7 @@ Start with the question-oriented routes below. Each indexed document has a stabl
 | RSI-017 | [TAMPAgent 中文调研与机器人 RSI 研究方案](tampagent-research/tampagent-research.zh-CN.md) | TAMPAgent: A Research Review and Robot RSI Study Proposal | 技术调研 · Research review | 2026-11-05 |
 | RSI-018 | [如何让一次实验的结果能成为下一次实验的输入](%E5%A6%82%E4%BD%95%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%AE%9E%E9%AA%8C%E7%9A%84%E7%BB%93%E6%9E%9C%E8%83%BD%E6%88%90%E4%B8%BA%E4%B8%8B%E4%B8%80%E6%AC%A1%E5%AE%9E%E9%AA%8C%E7%9A%84%E8%BE%93%E5%85%A5/%E5%A6%82%E4%BD%95%E8%AE%A9%E4%B8%80%E6%AC%A1%E5%AE%9E%E9%AA%8C%E7%9A%84%E7%BB%93%E6%9E%9C%E8%83%BD%E6%88%90%E4%B8%BA%E4%B8%8B%E4%B8%80%E6%AC%A1%E5%AE%9E%E9%AA%8C%E7%9A%84%E8%BE%93%E5%85%A5.zh-CN.md) | Turning One Experiment's Results into the Next Experiment's Inputs | 设计方案 · Design proposal | 2026-11-08 |
 | RSI-019 | [LingBot-Touch 与 Robot RSI：触觉表征和真实接触反馈中文调研](lingbot-touch-research/lingbot-touch-research.zh-CN.md) | LingBot-Touch for Robot RSI: Tactile Representations and Real-World Contact Feedback | 技术调研 · Research review | 2026-11-26 |
+| RSI-026 | [持续自我建模、快速运动适应与 MicroDuck 机器人递归自我改进研究](self-modeling-rma-research/self-modeling-rma-research.zh-CN.md) | Continuous Self-Modeling and Rapid Motor Adaptation for MicroDuck and Robot Recursive Self-Improvement: A Comparison with NVIDIA Robota-RSI | 技术调研 · Research review | 2026-12-16 |
 
 ### 仿真资产 场景与实验 · Simulation Assets, Scenes, and Experiments
 
