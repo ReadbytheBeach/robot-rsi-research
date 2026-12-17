@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/robot-rsi-research",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "reference_format": "https://github.com/ReadbytheBeach/thousand-brains",
   "categories": [
     {
@@ -96,7 +96,8 @@
         "RSI-017",
         "RSI-003",
         "RSI-025",
-        "RSI-026"
+        "RSI-026",
+        "RSI-027"
       ]
     },
     {
@@ -122,7 +123,8 @@
         "RSI-023",
         "RSI-021",
         "RSI-025",
-        "RSI-026"
+        "RSI-026",
+        "RSI-027"
       ]
     },
     {
@@ -1352,6 +1354,57 @@
         "RSI-023",
         "RSI-024",
         "RSI-025"
+      ]
+    },
+    {
+      "document_id": "RSI-027",
+      "path": "supersafe-research/supersafe-research.zh-CN.md",
+      "title_zh": "SuperSafe 与 MicroDuck 安全训练及机器人递归自我改进研究",
+      "title_en": "SuperSafe for MicroDuck: Safety-Constrained Reinforcement Learning and Robot Recursive Self-Improvement",
+      "language": "zh-CN",
+      "kind": "research_report",
+      "category": "motion",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "约束强化学习",
+        "可微分世界模型",
+        "跟踪代价预算",
+        "候选前向不变集",
+        "MicroDuck 靠墙起身",
+        "机器人递归自我改进"
+      ],
+      "topics_en": [
+        "Constrained reinforcement learning",
+        "Differentiable world model",
+        "Tracking cost budget",
+        "Candidate forward invariant set",
+        "MicroDuck fall recovery near walls",
+        "Robot recursive self-improvement"
+      ],
+      "question_zh": "MicroDuck 靠墙起身时可以偏离参考动作多少？怎样验证新策略能减少碰撞，又能让机器人按时站稳并继续行走？",
+      "reading_summary": [
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "SuperSafe 用跟踪代价预算控制动作偏差。在 G1 仿真中，从候选安全区域内出发，球形障碍和贴地横杆的碰撞率仍为 8.5% 和 12.0%。"
+        },
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "复算作者的两段演示日志，跳跃和下蹲的预算峰值分别比最近距离早 0.26 秒和 1.20 秒。这两个时间差不能用来估计控制延迟。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "用相同的倒地姿态和可部署观测比较四种训练方案，以安全起身并续行率为主指标，独立记录碰撞、堵转和主动停止。"
+        }
+      ],
+      "scope_zh": "核查项目页、方法图、仿真统计图、两段演示日志和 VelStand 源码，未核读论文全文。没有复现 G1 训练或开展新的 MicroDuck 仿真与真机试验。",
+      "related_ids": [
+        "RSI-010",
+        "RSI-018",
+        "RSI-020",
+        "RSI-022",
+        "RSI-025",
+        "RSI-026"
       ]
     }
   ]
